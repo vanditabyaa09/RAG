@@ -1,0 +1,38 @@
+# Environment
+.env
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# PyCharm support libs
+253_29346_142-pycharm-support-libs/
+
+# Vector store data (optional - uncomment if you don't want to track)
+# data/vector_store/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# uv lock file (optional - uncomment if you want to ignore)
+# uv.lock
